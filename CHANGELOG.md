@@ -5,6 +5,11 @@
 ## [Unreleased]
 
 ### Changed
+- Build against RustRover 2026.3.3 while retaining support for the 2026.3 series (builds `263.*`).
+
+## 0.3.4
+
+### Changed
 - Add support for Rust Rover 2024.3.2
 - Drop support for intellij and clion
 

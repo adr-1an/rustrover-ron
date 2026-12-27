@@ -19,17 +19,17 @@ Features included:
 
 <!-- Plugin description end -->
 
-## Installation
+## Installing this fork
 
-- Using IDE built-in plugin system:
-  
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "RON Extended Support (RustRover)"</kbd> >
-  <kbd>Install Plugin</kbd>
-  
-- Manually:
+This fork targets RustRover 2026.3.3 and supports the 2026.3 series (`263.*`).
+If you use RON LSP, disable it first. Both plugins register the same `RON` language ID and `.ron` file extension.
 
-  Download the [latest release](https://github.com/AmonDeShir/rustrover-ron-remix/releases/latest) and install it manually using
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
+1. Set `JAVA_HOME` to RustRover’s bundled JDK 25. On macOS, use `Contents/jbr/Contents/Home` inside `RustRover.app`.
+2. Run `./gradlew buildPlugin` on macOS or Linux, or `.\gradlew.bat buildPlugin` on Windows.
+3. In RustRover, open **Settings → Plugins → ⚙ → Install Plugin from Disk**.
+4. Select the ZIP in `build/distributions/` without extracting it.
+
+The [Marketplace listing][Download-link] and [upstream releases](https://github.com/AmonDeShir/rustrover-ron-remix/releases) provide the original plugin.
 
 ## Code Generation
 
@@ -45,4 +45,4 @@ Plugin based on the [IntelliJ Platform Plugin Template][template].
 [Download-badge]: https://img.shields.io/badge/Get-from_marketplace-vibrantgreen?labelColor=303437
 [Download-link]: https://plugins.jetbrains.com/plugin/26307-ron-extended-support-for-rust-rover
 [Kotlin-badge]: https://img.shields.io/badge/Made_with-Kotlin-0095D5?logo=kotlin&logoColor=0095D5&labelColor=303437
-[Build]: https://github.com/AmonDeShir/rustrover-ron-remix/actions/workflows/build.yml/badge.svg
+[Build]: https://github.com/adr-1an/rustrover-ron/actions/workflows/build.yml/badge.svg
